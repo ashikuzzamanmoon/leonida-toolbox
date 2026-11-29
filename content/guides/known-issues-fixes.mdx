@@ -1,19 +1,18 @@
 ---
 title: "Known Issues & Fixes"
-description: "GTA 6 crashing on PS5 with error CE-108255-1? Here is what is known, the fixes worth trying, and what to avoid until Rockstar patches it."
+description: "GTA 6 progression softlocks, crash error CE-108255-1, Xbox glitches, and reported post-patch issues with tested community workarounds."
 category: technical
-updated: "2026-11-24"
+updated: "2026-11-29"
 status: updating
 featured: false
 ---
 
-GTA 6 launched on November 19, 2026, and the first days brought a handful of real problems alongside the usual launch noise. The biggest one is a PS5 crash with error code CE-108255-1. The first post-launch patch, 01.002.002, was released on November 23, 2026, but its notes do not name CE-108255-1, so that error is still not confirmed fixed. This guide collects what is confirmed, the fixes worth trying, and the steps that waste your time. Last checked November 24, 2026.
+GTA 6 launched on November 19, 2026, and player reports have identified several serious progression softlocks, technical crashes, and performance anomalies. The first post-launch patch, 01.002.002, was released on November 23, 2026, but it did not resolve several critical blockers. This guide documents the top confirmed and reported issues, step-by-step workarounds, and claims that remain unproven.
 
 ## Current patch status
 
-- PS5: 01.002.000 (November 13, about 1 GB), then 01.002.001 (November 16, about 602 MB). Xbox got the same updates (about 2.2 GB and 1.6 GB).
-- Rockstar has published no changelog for either update, so what they changed is not public.
-- 01.002.002 (November 23, 2026): The first post-launch patch (version 01.002.002 on PS5, about 604 MB; version 1.0.2.2 on Xbox Series X|S, about 1.6 GB). Rockstar's patch notes list seven fixes:
+- **PS5:** 01.002.000 (November 13, about 1 GB), then 01.002.001 (November 16, about 602 MB). Xbox Series X|S received equivalent updates (about 2.2 GB and 1.6 GB).
+- **01.002.002 (November 23, 2026):** The first post-launch patch (version 01.002.002 on PS5, ~604 MB; version 1.0.2.2 on Xbox Series X|S, ~1.6 GB). Rockstar's patch notes listed seven fixes:
   - Addressed several issues that caused the game to crash.
   - Resolved a problem where weather conditions did not change for extended periods.
   - Fixed an issue that caused the game to not autosave correctly.
@@ -21,58 +20,122 @@ GTA 6 launched on November 19, 2026, and the first days brought a handful of rea
   - Fixed an issue where players were unable to lose their Wanted Level.
   - Resolved an issue preventing players from using the deadlift bar in the Gym.
   - Fixed a problem where partners did not hand over bags to sell to fences.
-- Version 01.002.002 is now the current version.
-- Separate from the game patch: PS5 system software 26.07-14.23.00 (released November 17, about 1.27 GB) is required before GTA 6 will start. If the game will not boot at all, check this first.
+- **Current status:** Version 01.002.002 is the latest deployed build. It did not resolve the Missing Persons softlock, the Raul's Plan softlock, or PS5 error CE-108255-1.
+- **PS5 system software:** Version 26.07-14.23.00 (November 17, ~1.27 GB) or later is required to run the game.
+
+## Top reported progression softlocks
+
+### 1. Missing Persons Chapter 3 softlock (REPORTED)
+
+This is currently the **top reported issue** in the GTA 6 community, with 303 players logging the bug on community tracker GTA6Bugs (entry #0261, the single most-viewed entry on the tracker).
+
+- **What happens:** Completing the Kelly County Missing Persons case early in Chapter 3 (during the narrative window where only Jason is playable) triggers an automatic character switch to Lucia. Following the switch, Jason remains permanently greyed out on the character wheel and refuses to answer his mobile phone, causing main story progression to stall completely.
+- **Official status:** Patch 01.002.002 does NOT fix this softlock. Rockstar has not commented.
+- **Workaround 1 (with prior save):** Load a manual save created prior to the final warehouse meeting in Port Gellhorn. Continue playing through Dealer's Choice as Jason until free character switching unlocks naturally (around the missions Dubious Provenance and Mami Knows Best). Save your game in a brand-new save slot, and only then proceed to complete Missing Persons.
+- **Workaround 2 (if no older save exists):** While controlling Lucia, open the mobile phone and place a call to Dunk (her contact from Chapter 2 in Port Gellhorn). Step outside into the open world, then attempt to switch characters again via the character wheel.
+- **Prevention:** Always create a manual save in an unused save slot before starting the Missing Persons case, or leave the case untouched until free character switching is permanently unlocked.
+
+### 2. Raul's Plan Chapter 4 softlock (REPORTED)
+
+The **second top reported issue**, occurring during Chapter 4 at approximately 72% story completion.
+
+- **What happens:** Players wait for a story-critical phone call from Raul to Lucia, but the call never triggers, halting progression through the main campaign.
+- **Official status:** Patch 01.002.002 did NOT fix this issue. Rockstar has not commented.
+- **Community workaround (reported by a GameRant writer, Nov 27 — community-reported, not guaranteed):**
+  1. Complete ALL of Yasmani's side jobs, specifically including the optional jewelry-store robberies unlocked by paying him for tips. Crucially, the 3 Yasmani jewelry jobs are actually REQUIRED for main story progression (many players who believe they are bugged simply haven't completed them), AND you must sell the stolen jewelry back to Yasmani.
+  2. Clear all pending notifications and reminders on Lucia's mobile phone.
+  3. Separate Jason and Lucia so they are not together in the same location or vehicle.
+  4. Create a manual save as Lucia inside the Vice City hotel room.
+  5. Fully power down the console (hold the hardware power button for 10–30 seconds to perform a full hard reset).
+  6. Reboot, reload the hotel save, and exit the hotel as Lucia alone. A phone call from Valentina should trigger instead. Complete Valentina's mission and pay the lawyer's $75,000 fee. Once paid, Raul's phone call triggers properly.
+
+### Additional reported blockers from community roundups
+
+- **Fully Catered mission crash (REPORTED):** Players report repeated game crashes during the Fully Catered mission preventing progression.
+- **Missing phone call from Raul in Chapter 4 (REPORTED):** Covered in the softlock section above.
+- **PS5 Error CE-108255-1:** Remains unfixed post-patch (detailed below).
 
 ## PS5 crash: error CE-108255-1
 
-- Since launch, PS5 players report the game closing to the home screen with error CE-108255-1. Some hit it right after the opening cutscene, others after 30-40 minutes of play. Crashes have also been reported at the same story points repeatedly: Lucia's prison sequence (even after skipping the opening cutscene) and Jason's section near the boat. Reports cover base, Digital, and Slim PS5 models, plus at least one PS5 Pro.
-- The code itself is not GTA 6 specific. Sony describes it as a general error with a game or application, with no specific cause given.
-- Rockstar has not named a cause or a fix. Its support guidance sends console errors to PlayStation and Xbox support.
-- Players who cleared the cache, rebuilt the database, reinstalled the game, or restored licences report the crash coming back. A full console reset has not fixed it for anyone quoted in reports either.
-- Patch 01.002.002 lists "several issues that caused the game to crash" but does not name CE-108255-1 specifically, so it is not confirmed fixed — keep it listed as unresolved until Rockstar names it or players confirm it is gone.
+- PS5 players continue to report crashes closing directly to the PlayStation home screen with error code CE-108255-1. Reports cover base PS5, Digital Edition, Slim, and PS5 Pro models. Common crash triggers include Lucia's prison sequence and Jason's boat section.
+- CE-108255-1 is Sony's general application error code, not a GTA-specific error.
+- Rockstar has not identified a root cause or specific fix, directing console crashes to PlayStation support.
+- Standard troubleshooting (clearing system cache, rebuilding database, reinstalling, restoring licenses) has not permanently resolved the crash for affected users.
+- Patch 01.002.002 referenced "several issues that caused the game to crash" in its general notes, but CE-108255-1 is not named and remains **unfixed**.
+
+## Xbox double-speed / FPS glitch (REPORTED)
+
+A glitch involving Xbox Quick Resume allows the Xbox Series X to run above its normal 30fps cap (confirmed by Digital Foundry on November 25, 2026).
+
+- **Symptom:** Because the game engine's internal simulation and physics rates are tied directly to frame rate, exceeding 30fps causes the game to run at approximately double speed (~2x fast).
+- **Status:** This is NOT a real 60fps mode. It produces hyper-accelerated, unplayable game speed and remains present on patch 01.002.002.
+
+## PS5 overheating / hardware failures (REPORTED, cause unconfirmed)
+
+Two Twitch streamers suffered fatal console hardware failures during GTA 6 play sessions:
+
+- **JoJoJosiah_ (Nov 21, 2026):** Console began smoking while the game was sitting paused, requiring a complete console replacement.
+- **shivjam (Nov 24, 2026):** Screen froze with green pixelation followed by total GPU failure; the console will no longer boot, despite being clean and kept in a well-ventilated space.
+
+### Diagnostic data and scope
+
+- An independent repair technician measured power draw of up to 274.2 W at the wall in a max-load test (typical PS5 games draw between 180–220 W, against the PS5's internal power supply design limit of 340–350 W).
+- A separate bench-tested PS5 recorded APU temperatures reaching 100.9°C with 15 thermal shutdowns logged.
+- **Official status:** These represent only a handful of isolated cases; the overwhelming majority of consoles run normally without thermal issues, and Xbox Series X|S consoles remain completely unaffected. As of November 26, 2026, neither Sony nor Rockstar has commented on these reports.
+- **Status label:** This issue is strictly **REPORTED (cause unconfirmed)** — do NOT treat the game as the proven cause of hardware failure.
+- **Recommended precautions:** Keep console exhaust vents completely clear and free of dust, maintain generous open air space around all sides of the console, and avoid leaving GTA 6 paused and unattended for extended periods.
+
+## Weather still stuck after 01.002.002 (REPORTED)
+
+Patch 01.002.002 explicitly claimed to fix an issue where weather conditions did not change for extended periods. However, numerous players report that weather remains stuck on permanent sunny and clear skies across PS5 and some Xbox consoles.
+
+### Community workaround (community-reported, not an official fix)
+
+- **PlayStation 5:** Fully power off the console. Hold the console's physical power button until you hear a second beep (about 7 seconds) to enter Safe Mode. Connect a controller via USB, select "Clear Cache and Rebuild Database," then choose **Clear System Cache** and reboot.
+- **Xbox Series X|S:** Fully shut down the console, unplug the power cable from the wall outlet for at least 2 minutes to drain residual board power, reconnect the cable, and turn the console back on.
+
+## Graphics downgrade claims after 01.002.002 (REPORTED, UNPROVEN)
+
+Starting November 28, 2026, some PS5 and PS5 Pro players on Reddit (including users Dem5869 and DrGonzoRoyale) reported perceived reductions in visual fidelity following patch 01.002.002. Allegations include blurrier textures, noticeable asset pop-in, weaker global illumination, pixelated cloud rendering, reduced water/rain reflections, flatter sunrises and sunsets, more aggressive depth-of-field blur, and reduced definition on facial models and hair.
+
+### Verification status: UNPROVEN
+
+- **Not proven:** The official patch notes list zero changes to graphics, visual rendering, or resolution.
+- No technical before-and-after image comparisons or frame analysis exist to substantiate any graphical reduction.
+- Many players report seeing zero visual change following the patch.
+- Rockstar has made no statement regarding visual alterations.
+- Player speculation that Rockstar adjusted PSSR 2 settings or quietly dialed back fidelity to relieve hardware thermal strain is strictly unverified speculation.
+- **Counterpoint:** A technical comparison published by Digital Foundry on November 28 found that the final retail release looks visibly better than early promotional trailers (note: this comparison evaluated the launch game against pre-release trailers, not patch differences).
 
 ## Other PS5 error codes
 
-GTA 6 has no error codes of its own — these are Sony's codes, and Rockstar has acknowledged none of them. The meanings and fixes below are Sony's own words from the PlayStation Support error-code pages.
+GTA 6 does not generate its own custom error codes. These are standard Sony system error codes; definitions and remedies reflect Sony's official support documentation:
 
 | Code | What Sony says it means | Sony's fix |
 | --- | --- | --- |
 | CE-107891-6 | Content isn't installing properly | Delete the game (Settings > Storage) and reinstall it |
-| CE-109258-5 | Unable to connect to the server — the game's licence could not be confirmed | Check the PlayStation status page, restart the PS5, then restore licences (Settings > Users and Accounts > Other > Restore Licences) |
-| CE-109245-1 | The licence information of the content can't be confirmed | Restart the PS5, sign in with the account that bought the game, and turn on Console Sharing and Offline Play |
-| NP-102944-0 | Please install the latest system software | Update the PS5 system software — GTA 6 needs version 26.07-14.23.00 or later |
+| CE-109258-5 | Unable to connect to the server — licence could not be confirmed | Check PlayStation Network status, restart PS5, then restore licences (Settings > Users and Accounts > Other > Restore Licences) |
+| CE-109245-1 | Licence information cannot be confirmed | Restart PS5, sign into the purchasing account, and enable Console Sharing and Offline Play |
+| NP-102944-0 | Please install latest system software | Update PS5 system software — GTA 6 requires 26.07-14.23.00 or later |
 
-## Fixes worth trying, in order
+## General troubleshooting steps, in order
 
-1. Install the GTA 6 update: highlight GTA 6 on the home screen, press Options, choose Check for Update. The current update is 01.002.002, about 604 MB on PS5 (1.6 GB on Xbox). Pre-load copies may not have installed it yet.
-2. Update the PS5 system software: Settings > System > System Software > System Software Update and Settings. GTA 6 needs version 26.07-14.23.00 or later.
-3. Close the game fully and restart the console: close GTA 6 from the control centre, then Power > Turn Off PS5 (not Rest Mode). Wait for the light to go out, then start it again.
-4. Clear the cache and rebuild the database (Safe Mode): turn the PS5 off completely, hold the power button until the second beep (about 7 seconds), connect the controller with a USB cable, press the PS button, then choose Clear Cache and Rebuild Database. This does not delete games or saves.
-5. Give the console air: make sure the vents have space on all sides.
-6. If GTA 6 is installed on an M.2 expansion SSD, move it to the internal drive and test there (Settings > Storage).
-7. Reinstall the game as a last resort. Deleting the game leaves saved data on the console. Downloading the whole game again takes a long time, so try the steps above first.
+1. **Verify update version:** Confirm you have installed patch 01.002.002 (~604 MB on PS5, ~1.6 GB on Xbox).
+2. **Update system software:** Ensure your console OS is up to date (PS5 requires 26.07-14.23.00+).
+3. **Full power cycle:** Fully power off the console (avoid Rest Mode), wait for all indicator lights to shut off, and power back on.
+4. **Clear cache (Safe Mode):** Boot PS5 into Safe Mode (hold power until second beep) and select Clear System Cache.
+5. **Ensure ventilation:** Check that all intake and exhaust vents have unobstructed airflow.
+6. **Internal storage test:** If running from an expansion M.2 SSD, transfer the game installation to the internal drive.
+7. **Reinstall as a last resort:** Reinstalling preserves save data but requires redownloading the entire game.
 
-## What not to do
+## Saving guidelines and avoiding lost progress
 
-- Do not factory reset your PS5 for this error. Players who did it say it did not help, and a reset erases everything on the console.
-- Do not delete your saved data. Saves are not the problem, and deleting them loses your progress for nothing.
-- Do not pay for a repair yet unless other games crash with the same code. If only GTA 6 crashes, the fix most likely comes from Rockstar in a patch.
-
-## Lost progress and saving
-
-- Some players report losing hours of progress after a crash, or after switching the console off mid-session, even with autosave on.
-- Patch 01.002.002 (November 23) fixed an issue that resulted in the game not autosaving correctly (per Rockstar's patch notes). If autosave failed before, update and test again — but keep saving by hand anyway, because the game still saves only after missions.
-- The game saves after main story missions and larger side missions, and never during a mission. Autosave does not appear in Save Game; after a crash, look for it in Load Game.
-- Save by hand before and after missions, and always before quitting. That way a crash costs minutes, not hours.
-- See the [Saves & Cross-Progression](/guides/saves-cross-progression) guide for how saving works.
+- The game saves automatically only upon concluding main story missions and significant side missions; autosave never fires mid-mission.
+- While patch 01.002.002 fixed an autosave failure bug, autosaves appear under **Load Game**, not Save Game.
+- Always maintain manual saves across multiple slots before and after major mission segments, and always before exiting the game.
 
 ## Other reported issues
 
-- PlayStation Network went down on November 18, hours before the US unlock, and was restored the same afternoon. Sony gave no cause. Services are back to normal.
-- Xbox Quick Resume is intermittent: at least one hands-on session reported the game failing to resume from sleep and returning the player to before the last checkpoint, losing about ten minutes.
-- Frame rate: Digital Foundry measured sustained drops to 23-24 frames per second in heavy action on the base PS5, with the Pro holding 30 and the Series S in the mid-20s. There is no 60fps mode; Rockstar has said the game is CPU-bound, with no plans for one even on PS5 Pro. See [Performance Settings](/guides/performance-settings).
-- Physical copies: the boxed edition contains a download code, not a disc. Some buyers received no code, or one that did not work. Rockstar's advice is to contact the retailer.
-- Small bugs: reviewers report minor visual issues, such as characters clipping through objects and pedestrians getting stuck. Rockstar has acknowledged one bug that makes the vignette effect stronger than intended; no fix date is known.
-
-If the game keeps crashing for you, note the exact spot where it happens and report it to Rockstar Support. Detailed reports are how a game bug gets fixed. This guide will be updated when Rockstar names a fix for CE-108255-1 or releases the next patch.
+- **Xbox Quick Resume checkpoint loss:** Quick Resume can occasionally fail upon resuming from sleep, returning players to an earlier checkpoint and costing 10–15 minutes of progress.
+- **Physical boxed editions:** Physical copies contain an activation voucher rather than a disc; contact your retailer if an insert was missing or non-functional.
+- **Screen vignette intensity:** Rockstar has acknowledged a bug causing the edge vignette effect to appear stronger than intended; a patch date has not yet been announced.
